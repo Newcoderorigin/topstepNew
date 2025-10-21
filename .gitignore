@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.eggs/
+.Python
+build/
+dist/
+.env
+
+# pytest cache
+.pytest_cache/
+
+# editor files
+*.swp
