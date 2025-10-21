@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=67", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "topstepx-gui"
+version = "0.1.0"
+description = "TopstepX Gateway monitoring GUI"
+authors = [{name = "TopstepX Automation", email = "engineering@example.com"}]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.26",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
